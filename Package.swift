@@ -7,8 +7,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Bacon",
-            url: "https://github.com/miniclip/bacon-ios/releases/download/5.3.4/Bacon-5.3.4.xcframework.zip",
-            checksum: "9b2a0a079d598318b10bda439d856c5f998e40a80873c9fcc6a758e32826cba3"
+            url: "https://github.com/miniclip/bacon-ios/releases/download/5.3.5/Bacon-5.3.5.xcframework.zip",
+            checksum: "74a24a62b8f815b7007a9b4f7608e565be02d15b9f6445fb376b0e61e82f3dfa"
         )
     ]
 )
